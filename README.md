@@ -1,5 +1,7 @@
 # Robust Bayesian VARs through Power Posteriors — replication code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24756305.svg)](https://doi.org/10.5281/zenodo.24756305)
+
 Replication package for
 
 > Huber, F., Marcellino, M., and Scheckel, T. (2026). Robust Bayesian VARs through Power Posteriors.
@@ -72,7 +74,7 @@ Project.toml, Manifest.toml   Julia environment (exact versions)
   julia --project=. -e 'using Pkg; Pkg.instantiate()'
   ```
   The helper package `BayesTime` is not in the General registry; `Pkg.instantiate()` fetches it from
-  <https://github.com/tscheckel/BayesTime> at the commit recorded in the Manifest. `BayesTime` depends on
+  <https://github.com/tscheckel/BayesTime> at the commit recorded in the Manifest (tag `v0.1.0`). `BayesTime` depends on
   `RCall`, so R must be installed before instantiating the Julia environment.
 - **R 4.5.2** (data preparation, the simple example, Figure B.1) with these packages, at the versions used:
 
@@ -195,6 +197,9 @@ in the last digits.
 Huber, F., Marcellino, M., and Scheckel, T. (2026). Robust Bayesian VARs through Power Posteriors.
 Journal of Business & Economic Statistics, forthcoming.
 ```
+
+Replication package: Huber, F., Marcellino, M., and Scheckel, T. (2026). Replication package for
+"Robust Bayesian VARs through Power Posteriors". Zenodo. <https://doi.org/10.5281/zenodo.24756305>
 
 ## License
 
