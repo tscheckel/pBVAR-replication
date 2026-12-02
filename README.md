@@ -1,6 +1,6 @@
 # Robust Bayesian VARs through Power Posteriors — replication code
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24756305.svg)](https://doi.org/10.5281/zenodo.24756305)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24756304.svg)](https://doi.org/10.5281/zenodo.24756304)
 
 Replication package for
 
@@ -181,8 +181,6 @@ Data preparation and the evaluation steps take a few minutes each.
 | `PBVAR_PLOTTING` | `0` | `1` displays diagnostic figures while running; output files are written either way |
 | `PBVAR_BLAS_THREADS` | unset (BLAS default) | number of BLAS threads; `1` helps when many single-core tasks share a node |
 | `PBVAR_RES_DIR` | `03results_pBVAR_sim/` | output directory of `estimation_pBVAR_sim.jl` |
-| `PBVAR_SIM_T` | `600` | sample length in the Monte Carlo |
-| `PBVAR_SIM_GRID` | `full` | `linear-gaussian` restricts the Monte Carlo to the correctly specified DGP |
 | `REUSE_CALIB` | `0` | `1` makes `submit_sim.sh` / `submit_case-study.sh` reuse `calibration.h5` |
 
 ## Reproducibility
@@ -199,7 +197,8 @@ Journal of Business & Economic Statistics, forthcoming.
 ```
 
 Replication package: Huber, F., Marcellino, M., and Scheckel, T. (2026). Replication package for
-"Robust Bayesian VARs through Power Posteriors". Zenodo. <https://doi.org/10.5281/zenodo.24756305>
+"Robust Bayesian VARs through Power Posteriors". Zenodo. <https://doi.org/10.5281/zenodo.24756304>
+(all versions; Zenodo lists the DOI of each release). All releases reproduce the results in the paper.
 
 ## License
 

@@ -37,13 +37,7 @@ dim2 = ["Gaussian", "Student", "SV", "MA"]
 dim3 = ["small", "medium", "large"]
 draws = 1:500
 
-# sample length; the paper uses T = 600. PBVAR_SIM_T overrides it, and
-# PBVAR_SIM_GRID=linear-gaussian restricts the grid to the correctly specified DGP.
-T = parse(Int, get(ENV, "PBVAR_SIM_T", "600"))
-if get(ENV, "PBVAR_SIM_GRID", "full") == "linear-gaussian"
-    dim1 = ["Linear"]
-    dim2 = ["Gaussian"]
-end
+T = 600
 dgp_grid = DataFrame([p for p in product(dim1, dim2, dim3, draws)], [:cmean, :errors, :modsize, :draw])
 
 # SIMULATE DATA
