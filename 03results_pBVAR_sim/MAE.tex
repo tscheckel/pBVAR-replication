@@ -1,0 +1,35 @@
+\begin{table}[!tb]
+\centering
+\caption{Relative mean absolute errors (MAE) for different DGP settings.}
+\label{tab:MAE}
+\begin{tabular}{rrrrrrrrr}
+  \toprule
+   & \multicolumn{2}{@{}c@{}}{\textbf{Gaussian}} & \multicolumn{2}{@{}c@{}}{\textbf{Student}} & \multicolumn{2}{@{}c@{}}{\textbf{SV}} & \multicolumn{2}{@{}c@{}}{\textbf{Serial}} \\
+  \midrule
+  \multicolumn{9}{c}{\textit{Small-sized model\vspace{.5em}}} \\
+  \textbf{Linear} & \cellcolor[HTML]{F1CAAB}{1.00} &  & \cellcolor[HTML]{F1CAAB}{1.09} & *** & \cellcolor[HTML]{F1CAAB}{1.05} & *** & \cellcolor[HTML]{ABDFD1}{0.99} & ** \\
+  \textbf{Longlag} & \cellcolor[HTML]{ABDFD1}{0.94} & *** & \cellcolor[HTML]{ABDFD1}{0.89} & *** & \cellcolor[HTML]{ABDFD1}{0.90} & *** & \cellcolor[HTML]{ABDFD1}{0.94} & *** \\
+  \textbf{Exo} & \cellcolor[HTML]{ABDFD1}{0.95} & *** & \cellcolor[HTML]{ABDFD1}{0.81} & *** & \cellcolor[HTML]{ABDFD1}{0.92} & *** & \cellcolor[HTML]{ABDFD1}{0.96} & *** \\
+  \textbf{Switch} & \cellcolor[HTML]{ABDFD1}{0.95} & *** & \cellcolor[HTML]{ABDFD1}{0.94} & *** & \cellcolor[HTML]{ABDFD1}{0.94} & *** & \cellcolor[HTML]{ABDFD1}{0.95} & *** \\
+  \midrule
+  \multicolumn{9}{c}{\textit{Medium-sized model\vspace{.5em}}} \\
+  \textbf{Linear} & \cellcolor[HTML]{F1CAAB}{1.03} & *** & \cellcolor[HTML]{F1CAAB}{1.15} & *** & \cellcolor[HTML]{F1CAAB}{1.11} & *** & \cellcolor[HTML]{ABDFD1}{0.99} &  \\
+  \textbf{Longlag} & \cellcolor[HTML]{ABDFD1}{0.96} & *** & \cellcolor[HTML]{ABDFD1}{0.94} & *** & \cellcolor[HTML]{ABDFD1}{0.94} & *** & \cellcolor[HTML]{ABDFD1}{0.95} & *** \\
+  \textbf{Exo} & \cellcolor[HTML]{ABDFD1}{0.98} & *** & \cellcolor[HTML]{ABDFD1}{0.91} & *** & \cellcolor[HTML]{ABDFD1}{0.98} & *** & \cellcolor[HTML]{ABDFD1}{0.99} & ** \\
+  \textbf{Switch} & \cellcolor[HTML]{ABDFD1}{0.94} & *** & \cellcolor[HTML]{ABDFD1}{0.93} & *** & \cellcolor[HTML]{ABDFD1}{0.93} & *** & \cellcolor[HTML]{ABDFD1}{0.94} & *** \\
+  \midrule
+  \multicolumn{9}{c}{\textit{Large-sized model\vspace{.5em}}} \\
+  \textbf{Linear} & \cellcolor[HTML]{ABDFD1}{0.99} & * & \cellcolor[HTML]{F1CAAB}{1.00} &  & \cellcolor[HTML]{F1CAAB}{1.01} &  & \cellcolor[HTML]{ABDFD1}{0.99} & * \\
+  \textbf{Longlag} & \cellcolor[HTML]{ABDFD1}{0.97} & *** & \cellcolor[HTML]{F1CAAB}{1.03} & *** & \cellcolor[HTML]{ABDFD1}{0.98} & *** & \cellcolor[HTML]{ABDFD1}{0.95} & *** \\
+  \textbf{Exo} & \cellcolor[HTML]{ABDFD1}{0.95} & *** & \cellcolor[HTML]{ABDFD1}{0.93} & *** & \cellcolor[HTML]{ABDFD1}{0.97} & *** & \cellcolor[HTML]{ABDFD1}{0.96} & *** \\
+  \textbf{Switch} & \cellcolor[HTML]{ABDFD1}{0.95} & *** & \cellcolor[HTML]{ABDFD1}{0.95} & *** & \cellcolor[HTML]{ABDFD1}{0.95} & *** & \cellcolor[HTML]{ABDFD1}{0.95} & *** \\
+  \bottomrule
+\end{tabular}
+\vspace{.5em} \newline
+\begin{flushleft}
+\footnotesize \textit{Notes:} Depicted are MAE ratios for pBVAR over BVAR. MAE was computed using the posterior median of the IRF estimates as a point estimate.
+Values below one (colored in green) indicate that pBVAR yields more accurate impulse responses than BVAR.
+MAE scores were averaged across all draws from a particular DGP and all model variables. The ratio is formed separately for each impulse response horizon and then averaged across horizons, so that every horizon receives equal weight.
+Significance stars refer to a two-sided paired t-test of the null hypothesis of no difference in average MAE between the two models, pooled across draws and horizons, with standard errors clustered by replication: *** p$<0.01$, ** p$<0.05$, * p$<0.10$, . p$<0.16$.
+\end{flushleft}
+\end{table}

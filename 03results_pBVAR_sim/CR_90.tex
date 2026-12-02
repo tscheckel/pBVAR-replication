@@ -1,0 +1,36 @@
+\begin{table}[!tb]
+\centering
+\caption{Frequentist coverage rates of the 90\% posterior credible intervals for different DGP settings.}
+\label{tab:CR_CR_90}
+\begin{tabular}{rrrrrrrrr}
+  \toprule
+   & \multicolumn{2}{@{}c@{}}{\textbf{Gaussian}} & \multicolumn{2}{@{}c@{}}{\textbf{Student}} & \multicolumn{2}{@{}c@{}}{\textbf{SV}} & \multicolumn{2}{@{}c@{}}{\textbf{Serial}} \\
+  \cmidrule{2-3}\cmidrule{4-5}\cmidrule{6-7}\cmidrule{8-9}
+   & pBVAR & BVAR & pBVAR & BVAR & pBVAR & BVAR & pBVAR & BVAR \\
+  \midrule
+  \multicolumn{9}{c}{\textit{Small-sized model\vspace{.5em}}} \\
+  \textbf{Linear} & \cellcolor[HTML]{F1CAAB}{0.93} & 0.89 & \cellcolor[HTML]{F1CAAB}{0.93} & 0.88 & \cellcolor[HTML]{ABDFD1}{0.93} & 0.86 & \cellcolor[HTML]{ABDFD1}{0.90} & 0.85 \\
+  \textbf{Longlag} & \cellcolor[HTML]{F1CAAB}{0.93} & 0.89 & \cellcolor[HTML]{F1CAAB}{0.96} & 0.90 & \cellcolor[HTML]{F1CAAB}{0.95} & 0.88 & \cellcolor[HTML]{ABDFD1}{0.90} & 0.88 \\
+  \textbf{Exo} & \cellcolor[HTML]{ABDFD1}{0.65} & 0.58 & \cellcolor[HTML]{ABDFD1}{0.76} & 0.68 & \cellcolor[HTML]{ABDFD1}{0.67} & 0.58 & \cellcolor[HTML]{ABDFD1}{0.62} & 0.57 \\
+  \textbf{Switch} & \cellcolor[HTML]{F1CAAB}{0.92} & 0.89 & \cellcolor[HTML]{F1CAAB}{0.95} & 0.87 & \cellcolor[HTML]{F1CAAB}{0.94} & 0.90 & \cellcolor[HTML]{ABDFD1}{0.89} & 0.86 \\
+  \midrule
+  \multicolumn{9}{c}{\textit{Medium-sized model\vspace{.5em}}} \\
+  \textbf{Linear} & \cellcolor[HTML]{ABDFD1}{0.90} & 0.88 & \cellcolor[HTML]{ABDFD1}{0.90} & 0.89 & \cellcolor[HTML]{ABDFD1}{0.90} & 0.88 & \cellcolor[HTML]{ABDFD1}{0.91} & 0.89 \\
+  \textbf{Longlag} & \cellcolor[HTML]{ABDFD1}{0.86} & 0.84 & \cellcolor[HTML]{ABDFD1}{0.87} & 0.84 & \cellcolor[HTML]{ABDFD1}{0.88} & 0.84 & \cellcolor[HTML]{ABDFD1}{0.85} & 0.82 \\
+  \textbf{Exo} & \cellcolor[HTML]{ABDFD1}{0.53} & 0.48 & \cellcolor[HTML]{ABDFD1}{0.69} & 0.63 & \cellcolor[HTML]{ABDFD1}{0.55} & 0.50 & \cellcolor[HTML]{ABDFD1}{0.53} & 0.49 \\
+  \textbf{Switch} & \cellcolor[HTML]{F1CAAB}{0.95} & 0.92 & \cellcolor[HTML]{F1CAAB}{0.96} & 0.90 & \cellcolor[HTML]{F1CAAB}{0.93} & 0.89 & \cellcolor[HTML]{F1CAAB}{0.92} & 0.89 \\
+  \midrule
+  \multicolumn{9}{c}{\textit{Large-sized model\vspace{.5em}}} \\
+  \textbf{Linear} & \cellcolor[HTML]{F1CAAB}{0.95} & 0.91 & \cellcolor[HTML]{F1CAAB}{0.96} & 0.90 & \cellcolor[HTML]{F1CAAB}{0.95} & 0.91 & \cellcolor[HTML]{F1CAAB}{0.94} & 0.90 \\
+  \textbf{Longlag} & \cellcolor[HTML]{ABDFD1}{0.83} & 0.80 & \cellcolor[HTML]{ABDFD1}{0.85} & 0.81 & \cellcolor[HTML]{ABDFD1}{0.85} & 0.81 & \cellcolor[HTML]{ABDFD1}{0.83} & 0.79 \\
+  \textbf{Exo} & \cellcolor[HTML]{ABDFD1}{0.68} & 0.61 & \cellcolor[HTML]{ABDFD1}{0.78} & 0.70 & \cellcolor[HTML]{ABDFD1}{0.67} & 0.60 & \cellcolor[HTML]{ABDFD1}{0.66} & 0.60 \\
+  \textbf{Switch} & \cellcolor[HTML]{F1CAAB}{0.94} & 0.91 & \cellcolor[HTML]{F1CAAB}{0.96} & 0.92 & \cellcolor[HTML]{F1CAAB}{0.94} & 0.91 & \cellcolor[HTML]{F1CAAB}{0.94} & 0.92 \\
+  \bottomrule
+\end{tabular}
+\vspace{.5em} \newline
+\begin{flushleft}
+\footnotesize \textit{Notes:} Depicted are coverage rates for pBVAR and BVAR.
+Rates are averaged across all draws per DGP, impulse response horizons and model variables.
+Cells colored green indicate that the pBVAR's coverage rate is closer to the nominal level than the BVAR's, cells colored orange indicate the opposite.
+\end{flushleft}
+\end{table}

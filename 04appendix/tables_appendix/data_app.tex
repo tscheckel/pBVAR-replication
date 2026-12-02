@@ -1,0 +1,32 @@
+\begin{table}[!tb]
+
+\caption{\label{tab:data_app}Variables used in the small, medium and large datasets for DGP calibration alongside their FRED-MD codes and transformations. The monetary policy instrument is ordered first in every dataset. The exogenous regressors are common to all model sizes and enter only the calibration of the Exo DGP. All series span January 1991 to December 2015, the period for which the instrument is available. Transformation codes refer to the following: 1 = level, 4 = log-level, 5 = 12-month log difference (year-on-year growth rate); logs are multiplied by 100.}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}[t]{lp{4.9cm}cccc}
+\toprule\toprule
+FRED-MD Code & Variable & Transformation & Small & Medium & Large\\
+\midrule
+\addlinespace[0.3em]
+\multicolumn{6}{l}{\textbf{Endogenous variables}}\\
+\hspace{1em}-- & Monetary policy instrument \citep{miranda-agrippino_ricco_2021_aejmacro, degaspieri_ricco_2021_wp} & 1 & X & X & X\\
+\hspace{1em}INDPRO & IP Index & 4 & X & X & X\\
+\hspace{1em}CPIAUCSL & CPI: All Items & 5 & X & X & X\\
+\hspace{1em}GS1 & 1-Year Treasury Rate & 1 & X & X & X\\
+\hspace{1em}UNRATE & Civilian Unemployment Rate & 4 &  & X & X\\
+\hspace{1em}PPICMM & PPI: Metals and metal products: Primary nonferrous metals & 5 &  & X & X\\
+\hspace{1em}S\&P 500 & S\&P's Common Stock Price Index: Composite & 4 &  &  & X\\
+\hspace{1em}BAAFFM & Moody's Baa Corporate Bond Minus FEDFUNDS & 1 &  &  & X\\
+\addlinespace[0.3em]
+\multicolumn{6}{l}{\textbf{Exogenous regressors (Exo DGP)}}\\
+\hspace{1em}M2REAL & Real M2 Money Stock & 4 & X & X & X\\
+\hspace{1em}CUSR0000SAC & CPI: Commodities & 5 & X & X & X\\
+\hspace{1em}CUMFNS & Capacity Utilization: Manufacturing & 1 & X & X & X\\
+\hspace{1em}CE16OV & Civilian Employment & 4 & X & X & X\\
+\hspace{1em}RPI & Real Personal Income & 4 & X & X & X\\
+\hspace{1em}CES3000000008 & Avg Hourly Earnings: Manufacturing & 5 & X & X & X\\
+\hspace{1em}HOUST & Housing Starts: Total New Privately Owned & 4 & X & X & X\\
+\hspace{1em}GS10 & 10-Year Treasury Rate & 1 & X & X & X\\
+\bottomrule\bottomrule
+\end{tabular}
+\end{table}

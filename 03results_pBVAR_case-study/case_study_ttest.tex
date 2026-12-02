@@ -1,0 +1,14 @@
+\begin{table}[!htbp]\centering
+\caption{pBVAR versus BVAR at the correctly specified DGP ($\eta = 0$).}
+\label{tab:case_study_ttest}
+\begin{tabular}{l cc}
+\toprule
+Metric & Value & $p$ \\
+\midrule
+Relative RMSE & 0.998 & 0.847 \\
+Log score difference & 0.031 & 0.352 \\
+\bottomrule
+\end{tabular}
+\vspace{.5em}
+\parbox{.9\textwidth}{\footnotesize \textit{Notes:} $N = 500$ replications of the correctly specified DGP. Relative RMSE: each model's IRF mean squared error averaged over replications, the ratio of its square root, pBVAR over BVAR, per horizon, averaged over horizons. Log score difference: joint log predictive density of the true IRF, pBVAR minus BVAR, averaged over horizons. Two-sided paired $t$-tests on one horizon-averaged pBVAR$-$BVAR difference per replication, i.e.\ H$_0$ is no difference in average loss between the two models. For relative RMSE the test is on the mean difference in squared errors, so it weights horizons by the size of the loss, whereas the reported ratio weights every horizon equally; the two agree under the null of no difference at any horizon.}
+\end{table}

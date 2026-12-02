@@ -1,0 +1,15 @@
+# posterior draws written by the estimation pipelines (several GB)
+03results_*/store/
+03results_*/outputs.jld2
+
+# SLURM logs
+00log_*/
+000log_*/
+
+# local environments and editors
+pixi.toml
+pixi.lock
+.vscode/
+.Rproj.user/
+.Rhistory
+.Rapp.history

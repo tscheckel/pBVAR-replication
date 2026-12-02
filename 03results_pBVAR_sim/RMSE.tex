@@ -1,0 +1,39 @@
+\begin{table}[!tb]
+\centering
+\caption{Relative IRF root mean squared errors (RMSE) and selected learning rates for different DGP settings.}
+\label{tab:RMSE}
+\setlength{\tabcolsep}{3pt}\small
+\begin{tabular}{rrrrrrrrrrrrr}
+  \toprule
+   & \multicolumn{3}{@{}c@{}}{\textbf{Gaussian}} & \multicolumn{3}{@{}c@{}}{\textbf{Student}} & \multicolumn{3}{@{}c@{}}{\textbf{SV}} & \multicolumn{3}{@{}c@{}}{\textbf{Serial}} \\
+  \cmidrule{2-4}\cmidrule{5-7}\cmidrule{8-10}\cmidrule{11-13}
+   & RMSE &  & $\phi$ & RMSE &  & $\phi$ & RMSE &  & $\phi$ & RMSE &  & $\phi$ \\
+  \midrule
+  \multicolumn{13}{c}{\textit{Small-sized model\vspace{.5em}}} \\
+  \textbf{Linear} & \cellcolor[HTML]{F1CAAB}{1.00} &  & 0.70 & \cellcolor[HTML]{F1CAAB}{1.11} & *** & 0.45 & \cellcolor[HTML]{F1CAAB}{1.06} & *** & 0.40 & \cellcolor[HTML]{ABDFD1}{0.99} & *** & 0.70 \\
+  \textbf{Longlag} & \cellcolor[HTML]{ABDFD1}{0.95} & *** & 0.75 & \cellcolor[HTML]{ABDFD1}{0.91} & *** & 0.55 & \cellcolor[HTML]{ABDFD1}{0.94} & *** & 0.55 & \cellcolor[HTML]{ABDFD1}{0.95} & *** & 0.80 \\
+  \textbf{Exo} & \cellcolor[HTML]{ABDFD1}{0.96} & *** & 0.80 & \cellcolor[HTML]{ABDFD1}{0.82} & *** & 0.65 & \cellcolor[HTML]{ABDFD1}{0.94} & *** & 0.70 & \cellcolor[HTML]{ABDFD1}{0.97} & *** & 0.80 \\
+  \textbf{Switch} & \cellcolor[HTML]{ABDFD1}{0.95} & *** & 0.75 & \cellcolor[HTML]{ABDFD1}{0.96} & *** & 0.50 & \cellcolor[HTML]{ABDFD1}{0.94} & *** & 0.55 & \cellcolor[HTML]{ABDFD1}{0.95} & *** & 0.75 \\
+  \midrule
+  \multicolumn{13}{c}{\textit{Medium-sized model\vspace{.5em}}} \\
+  \textbf{Linear} & \cellcolor[HTML]{F1CAAB}{1.06} & *** & 0.70 & \cellcolor[HTML]{F1CAAB}{1.22} & *** & 0.60 & \cellcolor[HTML]{F1CAAB}{1.17} & *** & 0.60 & \cellcolor[HTML]{F1CAAB}{1.01} & *** & 0.75 \\
+  \textbf{Longlag} & \cellcolor[HTML]{ABDFD1}{0.96} & *** & 0.85 & \cellcolor[HTML]{ABDFD1}{0.95} & *** & 0.75 & \cellcolor[HTML]{ABDFD1}{0.96} & *** & 0.80 & \cellcolor[HTML]{ABDFD1}{0.96} & *** & 0.85 \\
+  \textbf{Exo} & \cellcolor[HTML]{ABDFD1}{0.99} & ** & 0.75 & \cellcolor[HTML]{ABDFD1}{0.92} & *** & 0.70 & \cellcolor[HTML]{ABDFD1}{0.99} &  & 0.75 & \cellcolor[HTML]{ABDFD1}{1.00} &  & 0.80 \\
+  \textbf{Switch} & \cellcolor[HTML]{ABDFD1}{0.94} & *** & 0.70 & \cellcolor[HTML]{ABDFD1}{0.95} & *** & 0.60 & \cellcolor[HTML]{ABDFD1}{0.94} & *** & 0.65 & \cellcolor[HTML]{ABDFD1}{0.94} & *** & 0.75 \\
+  \midrule
+  \multicolumn{13}{c}{\textit{Large-sized model\vspace{.5em}}} \\
+  \textbf{Linear} & \cellcolor[HTML]{F1CAAB}{1.00} &  & 0.70 & \cellcolor[HTML]{F1CAAB}{1.02} & ** & 0.60 & \cellcolor[HTML]{F1CAAB}{1.04} & *** & 0.65 & \cellcolor[HTML]{F1CAAB}{1.01} &  & 0.70 \\
+  \textbf{Longlag} & \cellcolor[HTML]{ABDFD1}{0.97} & *** & 0.85 & \cellcolor[HTML]{F1CAAB}{1.06} & *** & 0.85 & \cellcolor[HTML]{ABDFD1}{0.99} & ** & 0.85 & \cellcolor[HTML]{ABDFD1}{0.95} & *** & 0.85 \\
+  \textbf{Exo} & \cellcolor[HTML]{ABDFD1}{0.97} & *** & 0.75 & \cellcolor[HTML]{ABDFD1}{0.93} & *** & 0.70 & \cellcolor[HTML]{ABDFD1}{0.98} & ** & 0.75 & \cellcolor[HTML]{ABDFD1}{0.96} & *** & 0.75 \\
+  \textbf{Switch} & \cellcolor[HTML]{ABDFD1}{0.95} & *** & 0.70 & \cellcolor[HTML]{ABDFD1}{0.96} & *** & 0.65 & \cellcolor[HTML]{ABDFD1}{0.96} & *** & 0.70 & \cellcolor[HTML]{ABDFD1}{0.95} & *** & 0.75 \\
+  \bottomrule
+\end{tabular}
+\vspace{.5em} \newline
+\begin{flushleft}
+\footnotesize \textit{Notes:} Depicted are RMSE ratios of pBVAR over BVAR, with the posterior mean of the impulse responses as point estimate.
+Values below one (colored in green) indicate that pBVAR yields more accurate impulse responses than BVAR.
+At each impulse response horizon, squared errors are averaged across all replications of a particular DGP and across all model variables before taking the square root. Ratios are formed separately for each horizon and then averaged across horizons, so that every horizon receives equal weight.
+Significance stars refer to a two-sided paired t-test of the null hypothesis of no difference in average squared error between the two models, pooled across replications and horizons, with standard errors clustered by replication: *** p$<0.01$, ** p$<0.05$, * p$<0.10$, . p$<0.16$.
+The columns $\phi$ report the median of the equation-specific learning rates selected by SafeBayes for the pBVAR, pooled across all equations and all replications of a particular DGP.
+\end{flushleft}
+\end{table}

@@ -1,0 +1,22 @@
+\begin{table}[!tb]
+\centering
+\caption{Relative IRF log scores --- Large-sized model.}
+\label{tab:LS_large}
+\begin{tabular}{rrrrrrrrr}
+  \toprule
+   & \multicolumn{2}{@{}c@{}}{\textbf{Gaussian}} & \multicolumn{2}{@{}c@{}}{\textbf{Student}} & \multicolumn{2}{@{}c@{}}{\textbf{SV}} & \multicolumn{2}{@{}c@{}}{\textbf{Serial}} \\
+  \midrule
+  \textbf{Linear} & \cellcolor[HTML]{F1CAAB}{-0.31} & *** & \cellcolor[HTML]{F1CAAB}{-0.55} & *** & \cellcolor[HTML]{F1CAAB}{-0.42} & *** & \cellcolor[HTML]{ABDFD1}{0.03} &  \\
+  \textbf{Longlag} & \cellcolor[HTML]{ABDFD1}{0.20} & *** & \cellcolor[HTML]{ABDFD1}{0.06} & ** & \cellcolor[HTML]{ABDFD1}{0.21} & *** & \cellcolor[HTML]{ABDFD1}{0.38} & *** \\
+  \textbf{Exo} & \cellcolor[HTML]{ABDFD1}{1.88} & *** & \cellcolor[HTML]{ABDFD1}{1.44} & *** & \cellcolor[HTML]{ABDFD1}{1.95} & *** & \cellcolor[HTML]{ABDFD1}{1.75} & *** \\
+  \textbf{Switch} & \cellcolor[HTML]{F1CAAB}{-0.13} & *** & \cellcolor[HTML]{F1CAAB}{-0.39} & *** & \cellcolor[HTML]{F1CAAB}{-0.15} & *** & \cellcolor[HTML]{ABDFD1}{0.05} & *** \\
+  \bottomrule
+\end{tabular}
+\vspace{.5em} \newline
+\begin{flushleft}
+\footnotesize \textit{Notes:} Depicted are log score differences of pBVAR minus BVAR.
+Values above zero (colored in green) indicate that pBVAR assigns higher density to the true impulse responses than BVAR.
+At each impulse response horizon the score is the joint log predictive density of the true impulse responses across all model variables. Differences are averaged across all draws from a particular DGP and across horizons.
+Significance stars refer to a two-sided paired t-test of the null hypothesis of no difference in average log score, pooled across draws and horizons, with standard errors clustered by replication: *** p$<0.01$, ** p$<0.05$, * p$<0.10$, . p$<0.16$.
+\end{flushleft}
+\end{table}

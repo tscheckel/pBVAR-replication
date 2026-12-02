@@ -1,0 +1,23 @@
+\begin{table}[!tb]
+\centering
+\caption{Coverage rates (90\%) --- Large-sized model.}
+\label{tab:CR_CR_90_large}
+\begin{tabular}{rrrrrrrrr}
+  \toprule
+   & \multicolumn{2}{@{}c@{}}{\textbf{Gaussian}} & \multicolumn{2}{@{}c@{}}{\textbf{Student}} & \multicolumn{2}{@{}c@{}}{\textbf{SV}} & \multicolumn{2}{@{}c@{}}{\textbf{Serial}} \\
+  \cmidrule{2-3}\cmidrule{4-5}\cmidrule{6-7}\cmidrule{8-9}
+   & pBVAR & BVAR & pBVAR & BVAR & pBVAR & BVAR & pBVAR & BVAR \\
+  \midrule
+  \textbf{Linear} & \cellcolor[HTML]{F1CAAB}{0.95} & 0.91 & \cellcolor[HTML]{F1CAAB}{0.96} & 0.90 & \cellcolor[HTML]{F1CAAB}{0.95} & 0.91 & \cellcolor[HTML]{F1CAAB}{0.94} & 0.90 \\
+  \textbf{Longlag} & \cellcolor[HTML]{ABDFD1}{0.83} & 0.80 & \cellcolor[HTML]{ABDFD1}{0.85} & 0.81 & \cellcolor[HTML]{ABDFD1}{0.85} & 0.81 & \cellcolor[HTML]{ABDFD1}{0.83} & 0.79 \\
+  \textbf{Exo} & \cellcolor[HTML]{ABDFD1}{0.68} & 0.61 & \cellcolor[HTML]{ABDFD1}{0.78} & 0.70 & \cellcolor[HTML]{ABDFD1}{0.67} & 0.60 & \cellcolor[HTML]{ABDFD1}{0.66} & 0.60 \\
+  \textbf{Switch} & \cellcolor[HTML]{F1CAAB}{0.94} & 0.91 & \cellcolor[HTML]{F1CAAB}{0.96} & 0.92 & \cellcolor[HTML]{F1CAAB}{0.94} & 0.91 & \cellcolor[HTML]{F1CAAB}{0.94} & 0.92 \\
+  \bottomrule
+\end{tabular}
+\vspace{.5em} \newline
+\begin{flushleft}
+\footnotesize \textit{Notes:} Depicted are coverage rates for pBVAR and BVAR.
+Rates are averaged across all draws per DGP, impulse response horizons and model variables.
+Cells colored green indicate that the pBVAR's coverage rate is closer to the nominal level than the BVAR's, cells colored orange indicate the opposite.
+\end{flushleft}
+\end{table}

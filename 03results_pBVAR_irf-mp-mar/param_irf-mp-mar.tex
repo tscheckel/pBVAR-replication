@@ -1,0 +1,26 @@
+\begin{table}[!tb]
+\centering
+\caption{Equation-specific hyperparameters for robust and non-robust VARs.}
+\label{tab:param_irf-mp-mar}
+\begin{tabular}{rrclrl}
+  \toprule
+   & \multicolumn{3}{@{}c@{}}{\textbf{pBVAR}} & \multicolumn{2}{@{}c@{}}{\textbf{BVAR}} \\
+  \cmidrule{2-4}\cmidrule{5-6}
+   & $\phi$ & $\kappa_1$ & $\kappa_2$ & $\kappa_1$ & $\kappa_2$ \\
+  \midrule
+  \multicolumn{6}{c}{\textit{VAR(12)}} \\
+  \textbf{INDPRO} & 0.25 & 0.03 & $<10^{-2}$ & 0.04 & $<10^{-2}$ \\
+  \textbf{CPIAUCSL} & 0.35 & 0.14 & $<10^{-2}$ & 0.39 & 0.05 \\
+  \textbf{GS1} & 0.60 & 0.18 & $<10^{-2}$ & 0.29 & $<10^{-2}$ \\
+  \midrule
+  \multicolumn{6}{c}{\textit{VAR(24)}} \\
+  \textbf{INDPRO} & 0.30 & 0.02 & $<10^{-2}$ & 0.04 & $<10^{-2}$ \\
+  \textbf{CPIAUCSL} & 0.55 & 1.32 & $<10^{-2}$ & 4.47 & $<10^{-2}$ \\
+  \textbf{GS1} & 0.55 & 0.10 & $<10^{-2}$ & 0.16 & $<10^{-2}$ \\
+  \bottomrule
+\end{tabular}
+\vspace{.5em} \newline
+\begin{flushleft}
+\footnotesize \textit{Notes:} Learning rates ($\phi$) and prior variance hyperparameters ($\kappa_1, \kappa_2$) for each equation of the robustified pBVAR and the standard BVAR.
+\end{flushleft}
+\end{table}

@@ -1,0 +1,34 @@
+\begin{table}[!tb]
+\centering
+\caption{Forecast error variance decomposition for robust and non-robust VARs.}
+\label{tab:fevds}
+\begin{tabular}{rrlrlrlrlrlrl}
+  \toprule
+   & \multicolumn{4}{@{}c@{}}{\textbf{INDPRO}} & \multicolumn{4}{@{}c@{}}{\textbf{CPIAUCSL}} & \multicolumn{4}{@{}c@{}}{\textbf{GS1}} \\
+  \cmidrule{2-5}\cmidrule{6-9}\cmidrule{10-13}
+   & \multicolumn{2}{@{}c@{}}{pBVAR} & \multicolumn{2}{@{}c@{}}{BVAR} & \multicolumn{2}{@{}c@{}}{pBVAR} & \multicolumn{2}{@{}c@{}}{BVAR} & \multicolumn{2}{@{}c@{}}{pBVAR} & \multicolumn{2}{@{}c@{}}{BVAR} \\
+  \midrule
+  \multicolumn{13}{c}{\textit{VAR(12)\vspace{.5em}}} \\
+  \textbf{1} & 10.49 & \textcolor{gray}{(0.03)} & 11.00 & \textcolor{gray}{(0.03)} & 33.18 & \textcolor{gray}{(0.06)} & 25.58 & \textcolor{gray}{(0.05)} & 57.08 & \textcolor{gray}{(0.06)} & 60.54 & \textcolor{gray}{(0.06)} \\
+  \textbf{3} & 10.49 & \textcolor{gray}{(0.03)} & 8.66 & \textcolor{gray}{(0.03)} & 32.57 & \textcolor{gray}{(0.06)} & 22.07 & \textcolor{gray}{(0.05)} & 57.88 & \textcolor{gray}{(0.08)} & 61.00 & \textcolor{gray}{(0.07)} \\
+  \textbf{12} & 10.50 & \textcolor{gray}{(0.03)} & 3.55 & \textcolor{gray}{(0.02)} & 29.37 & \textcolor{gray}{(0.07)} & 25.35 & \textcolor{gray}{(0.07)} & 60.78 & \textcolor{gray}{(0.14)} & 63.68 & \textcolor{gray}{(0.11)} \\
+  \textbf{24} & 10.56 & \textcolor{gray}{(0.03)} & 3.74 & \textcolor{gray}{(0.04)} & 33.03 & \textcolor{gray}{(0.06)} & 32.08 & \textcolor{gray}{(0.07)} & 62.99 & \textcolor{gray}{(0.17)} & 64.82 & \textcolor{gray}{(0.13)} \\
+  \textbf{$\infty$} & 11.25 & \textcolor{gray}{(0.06)} & 12.86 & \textcolor{gray}{(0.12)} & 33.65 & \textcolor{gray}{(0.08)} & 32.97 & \textcolor{gray}{(0.08)} & 50.44 & \textcolor{gray}{(0.19)} & 48.93 & \textcolor{gray}{(0.15)} \\
+  \midrule
+  \multicolumn{13}{c}{\textit{VAR(24)\vspace{.5em}}} \\
+  \textbf{1} & 18.29 & \textcolor{gray}{(0.05)} & 21.96 & \textcolor{gray}{(0.07)} & 41.68 & \textcolor{gray}{(0.10)} & 26.11 & \textcolor{gray}{(0.09)} & 40.93 & \textcolor{gray}{(0.10)} & 52.44 & \textcolor{gray}{(0.10)} \\
+  \textbf{3} & 18.29 & \textcolor{gray}{(0.05)} & 20.13 & \textcolor{gray}{(0.07)} & 41.11 & \textcolor{gray}{(0.10)} & 25.55 & \textcolor{gray}{(0.09)} & 41.84 & \textcolor{gray}{(0.10)} & 53.00 & \textcolor{gray}{(0.10)} \\
+  \textbf{12} & 18.31 & \textcolor{gray}{(0.05)} & 12.17 & \textcolor{gray}{(0.07)} & 36.78 & \textcolor{gray}{(0.11)} & 21.57 & \textcolor{gray}{(0.09)} & 45.83 & \textcolor{gray}{(0.16)} & 56.08 & \textcolor{gray}{(0.13)} \\
+  \textbf{24} & 18.36 & \textcolor{gray}{(0.06)} & 9.39 & \textcolor{gray}{(0.08)} & 39.69 & \textcolor{gray}{(0.09)} & 26.58 & \textcolor{gray}{(0.08)} & 49.50 & \textcolor{gray}{(0.19)} & 58.68 & \textcolor{gray}{(0.15)} \\
+  \textbf{$\infty$} & 19.00 & \textcolor{gray}{(0.07)} & 21.41 & \textcolor{gray}{(0.18)} & 40.45 & \textcolor{gray}{(0.10)} & 29.36 & \textcolor{gray}{(0.08)} & 42.99 & \textcolor{gray}{(0.18)} & 47.21 & \textcolor{gray}{(0.16)} \\
+  \bottomrule
+\end{tabular}
+\vspace{.5em} \newline
+\begin{flushleft}
+\footnotesize \textit{Notes:} Share 
+        of the squared forecast error of each variable which is explained 
+        through the monetary policy surprise at different impulse response horizons.
+        $\infty$ is approximated using 120 periods. FEVD values are in percentage points.
+        The second column for each variable reports, in parentheses, the standard deviation of the FEVD share across posterior draws, expressed as a fraction.
+\end{flushleft}
+\end{table}
